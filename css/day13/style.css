@@ -1,0 +1,25 @@
+h1{
+    color:black;
+   /* background-color: aqua;
+    text-align-last:center;*/
+
+    /* direction:rtl; 
+    direction:ltr;
+    unicode-bidi: bidi-override;*/
+
+
+    /*text-decoration-line: overline underline;
+    text-decoration-color: aqua;
+    text-decoration-style: dotted;*/
+
+    /*text-transform: lowercase;*/
+}
+
+/* text-align: left, right,center,justify*/
+/*text-align-last: left,right,center,justify*/
+
+p{
+    text-indent: 50px;
+    letter-spacing: 1px;
+    line-height: 20px; 
+}

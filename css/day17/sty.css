@@ -1,0 +1,346 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+}
+
+.container{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+image{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.orbit{
+    height: 100px;
+    width: 100px;
+    /*background-color: green;*/
+    position: relative;
+}
+
+.sun{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+    font-size: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: -30px;
+    top: -30px;
+}
+
+.orbital1{
+    height: 200px;
+    width: 200px;
+    border:  1px dashed white;
+    border-radius:50%;
+    position: absolute;
+    right: -20px;
+    top: -80px;
+}
+
+.mercury{
+    height: 40px;
+    width: 40px;
+    background-color: orange;
+    border-radius: 50%;
+    font-size: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    animation-name: mercury;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes mercury {
+    from{
+     transform: rotate(0deg) translate(100px) rotate(0deg) ;
+    }
+    to{
+     transform: rotate(360deg) translate(100px) rotate(-360deg);
+    }
+}
+
+.orbital2{
+    height: 300px;
+    width: 300px;
+    border:  1px dashed white;
+    border-radius:50%;
+    position: absolute;
+    right: -70px;
+    top: -130px;
+}
+
+.venus{
+    height: 45px;
+    width: 45px;
+    background-color: brown;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    animation-name: venus;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes venus {
+    from{
+     transform: rotate(0deg) translate(150px) rotate(0deg) ;
+    }
+    to{
+     transform: rotate(360deg) translate(150px) rotate(-360deg);
+    }
+}
+
+.orbital3{
+    height: 410px;
+    width: 410px;
+    border:  1px dashed white;
+    border-radius:50%;
+    position: absolute;
+    right: -130px;
+    top: -180px;
+}
+
+.earth{
+    height: 55px;
+    width: 55px;
+    background-color:blue;
+    border-radius: 50%;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    animation-name: earth;
+    animation-duration: 6.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes earth {
+    from{
+     transform: rotate(0deg) translate(200px) rotate(0deg) ;
+    }
+    to{
+     transform: rotate(360deg) translate(200px) rotate(-360deg);
+    }
+}
+
+.orbital4{
+    height: 550px;
+    width: 550px;
+    border:  1px dashed white;
+    border-radius:50%;
+    position: absolute;
+    right: -200px;
+    top: -250px;
+}
+
+.mars{
+    height: 65px;
+    width: 65px;
+    background-color:red;
+    border-radius: 50%;
+    font-size: 1.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    animation-name: mars;
+    animation-duration: 8s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes mars {
+    from{
+     transform: rotate(0deg) translate(270px) rotate(0deg) ;
+    }
+    to{
+     transform: rotate(360deg) translate(270px) rotate(-360deg);
+    }
+}
+
+.orbital5{
+    height: 670px;
+    width: 670px;
+    border:  1px dashed white;
+    border-radius:50%;
+    position: absolute;
+    right: -270px;
+    top: -300px;
+}
+
+
+.jupiter{
+    height: 70px;
+    width: 70px;
+    background-color:rgb(240, 77, 2);
+    border-radius: 50%;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    animation-name:jupiter;
+    animation-duration: 9.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes jupiter {
+    from{
+     transform: rotate(0deg) translate(340px) rotate(0deg) ;
+    }
+    to{
+     transform: rotate(360deg) translate(340px) rotate(-360deg);
+    }
+}
+
+
+.orbital6{
+    height: 820px;
+    width:  820px;
+    border:  1px dashed white;
+    border-radius:50%;
+    position: absolute;
+    right: -340px;
+    top: -370px;
+}
+
+
+.saturn{
+    height: 70px;
+    width: 70px;
+    background-color:rgb(2, 240, 81);
+    border-radius: 50%;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    animation-name:saturn;
+    animation-duration: 10.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes saturn {
+    from{
+     transform: rotate(0deg) translate(415px) rotate(0deg) ;
+    }
+    to{
+     transform: rotate(360deg) translate(415px) rotate(-360deg);
+    }
+}
+
+.orbital7{
+    height: 970px;
+    width:  970px;
+    border:  1px dashed white;
+    border-radius:50%;
+    position: absolute;
+    right: -420px;
+    top: -440px;
+}
+
+
+.uranus{
+    height: 65px;
+    width: 65px;
+    background-color:rgb(58, 183, 255);
+    border-radius: 50%;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    animation-name:uranus;
+    animation-duration: 12s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes uranus {
+    from{
+     transform: rotate(0deg) translate(485px) rotate(0deg) ;
+    }
+    to{
+     transform: rotate(360deg) translate(485px) rotate(-360deg);
+    }
+}
+
+.orbital8{
+    height: 1120px;
+    width:  1120px;
+    border:  1px dashed white;
+    border-radius:50%;
+    position: absolute;
+    right: -500px;
+    top: -520px;
+}
+
+
+.neptune{
+    height: 65px;
+    width: 65px;
+    background-color:rgb(193, 58, 255);
+    border-radius: 50%;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    animation-name:neptune;
+    animation-duration: 13.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes neptune {
+    from{
+     transform: rotate(0deg) translate(560px) rotate(0deg) ;
+    }
+    to{
+     transform: rotate(360deg) translate(560px) rotate(-360deg);
+    }
+}

@@ -1,0 +1,49 @@
+.container{
+    height:650px ;
+    width: 900px;
+    background-color:darkslateblue;
+    display: grid;
+}
+.box{
+    display: inline-block;
+}
+.box1{
+    background-color: #008000;
+    height: 650px;
+    width: 250px;
+}
+.box2{
+    background-color: green;
+    height: 200px;
+    width: 400px;
+}
+.box3{
+    background-color: red;
+    height: 200px;
+    width: 250px;
+}
+.box4{
+    background-color: yellow;
+    height: 20px;
+    width: 40px;
+}
+.box5{
+    background-color: red;
+    height: 20px;
+    width: 40px;
+}
+.box6{
+    background-color: green;
+    height: 20px;
+    width: 40px;
+}
+.box7{
+    background-color: red;
+    height: 20px;
+    width: 40px;
+}
+.box8{
+    background-color: yellow;
+    height: 20px;
+    width: 40px;
+}

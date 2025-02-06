@@ -1,0 +1,15 @@
+.rohit{
+    height: 500px;
+    width: 400px;
+    float: left;
+    margin-right: 20px;
+}
+
+.virat{
+    margin-left: 20px;
+    height: 500px;
+    width: 400px;
+    float: right;
+   /* clear: left;*/
+
+}

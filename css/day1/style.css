@@ -1,0 +1,20 @@
+h1{
+    color: aquamarine;
+    background-color: black;
+}
+ul{
+    background-color: brown;
+}
+/*select by class name*/
+/* You need to apply dot(.) first*/
+.first{
+    background-color: aqua;
+}
+.second{
+    background-color: chartreuse;
+}
+/* select by id(unique) name*/
+/* hme pahle (#) ko use krna hai then id name*/
+#first{
+    background-color: pink;
+}

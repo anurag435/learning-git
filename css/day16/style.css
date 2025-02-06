@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+}
+
+.container{
+    background-color: wheat;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Box{
+    height: 200px;
+    width: 200px;
+    background-color: yellow;
+    font-size: 4rem;
+    border: 5px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition-property: all;
+    transition-duration: 3s;
+    transition-timing-function: linear;
+}
+
+.Box:hover{
+    /*transform: translate(400px, -300px);*/
+    /*transform: scale(2,3);*/
+    /*transform: rotate(45deg);*/
+    /*transform: skew(40deg);*/
+    /*transform: translate(200px,300px)  scale(2)  rotate(50deg)  skew(30deg);*/
+    transform: rotate(45deg);
+    transform-origin:bottom right  ;
+}
+
+
+/* single translate: X axis*/
+/* double vaue in translate:X axis,Y axis*/
+/* X-axis:positive:right,else left*/
+/* Y-axis:positive:bottom,else top*/
+/*scale single value,it will scale by x axis*/
+/* scale two values,it will scale by x and y axis respectively*/
+/* rotate the box;positive value: clock-wise else anticlock-wise*/

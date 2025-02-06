@@ -1,0 +1,31 @@
+
+.A{
+    box-sizing: border-box;
+    background-color: aqua;
+    border: 5px;
+    border-color: black;
+    border-style:solid;
+    width: 30vw;
+    text-align: center;
+    margin: 5px;
+}
+.B{
+    box-sizing: border-box;
+    background-color: aqua;
+    border: 5px;
+    border-color: black;
+    border-style:solid;
+    width: 30vw;
+    text-align: center;
+    margin: 5px;
+}
+.C{
+    box-sizing: border-box;
+    background-color: aqua;
+    border: 5px;
+    border-color: black;
+    border-style:solid;
+    width: 30vw;
+    text-align: center;
+    margin: 5px;
+}

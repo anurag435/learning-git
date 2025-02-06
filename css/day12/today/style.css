@@ -1,0 +1,37 @@
+.container{
+    background-color: blue;
+   /* height: 400px;
+    width: 400px;*/
+    display: flex;
+}
+
+/*@media(max-width:500px){
+    .container{
+        background-color: rgb(219, 82, 82);
+        height: 200px;
+        width: 200px;
+    }
+}*/
+
+.box{
+    height: 300px;
+    width: 300px;
+    color: red;
+    background-color: aqua;
+    margin: 30px;
+}
+
+/*Mobile phone*/
+/*mobile first approach*/
+@media(max-width:600px){
+    .container{
+        flex-direction: column;
+    }
+}
+
+/*min-width 601px,max-width 900px => tablet*/
+@media(min-width:601px)and(max-width:900px){
+
+    
+}
+

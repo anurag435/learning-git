@@ -1,0 +1,31 @@
+h1{
+    color:rgb(211, 148, 12);
+    background-color: aqua;
+}
+/*change by rgb*/
+/*0-255*/
+
+
+/*pixel size is determined by your device size*/
+/*em,relative to parent font size*/
+/*rem,relative to HTML font size*/
+/* % relative to parent font size*/
+h2{
+    color: darkblue;
+}
+body{
+    background-image: url();
+}
+/*change by name*/
+ul{
+    color:#500e2f
+}
+
+/*hexadecimal ko use krna*/
+/* #tag use,6 character(0-f)*/
+
+p{
+    color:hsla(100, 85%, 45%,0.9)
+}
+
+/* a means alpha,it show tranparency its value varies from(0-1)*/

@@ -1,0 +1,33 @@
+.container{
+    display: flex;
+    background-color: aqua;
+    flex-direction: row;
+}
+
+.box{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+}
+
+/* flex item*/
+/*order: it defines the  oredr of element*/
+/*default order is 0*/
+.box1{
+    background-color: red;
+}
+
+.box2{
+    background-color: blue;
+    /*flex-grow:1;*/
+}
+
+.box3{
+    background-color: green;
+    /* flex-grow:3;*/
+   /* flex-shrink: 2;*/
+}
+
+.box4{
+    background-color:orange;
+}

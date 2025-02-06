@@ -1,0 +1,31 @@
+.container{
+    background-color: blanchedalmond;
+    margin-left: 200px;
+    margin-top: 150px;
+    height: 1000px;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+}
+.box1{
+    background-color: red;
+}
+.box2{
+    background-color: blue;
+    position:fixed;
+    top: 40px;
+    left: 50px;
+    
+}
+/* static - no change*/
+/* relative-according to it's original position: top , bottom ,left ,right*/
+/* absolute */
+/* fixed - position according to viewport( ye apni position chhodata nhi hai)*/
+.box3{
+    background-color: green;
+}
+.box4{
+    background-color: orange;
+}

@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    color: #020202;
+    text-align: center;
+    background-color: #387cc5;
+    background-size: cover;
+  }
+  
+  .weather-app {
+    background: rgba(253, 253, 253, 0.6);
+    border-radius: 12px;
+    padding: 30px;
+    width: 90%;
+    max-width: 400px;
+    margin: 100px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  .weather-app h1 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+  }
+  
+  .weather-app input {
+    width: 80%;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+  }
+  
+  .weather-app button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: #39aabe;
+    color: #1130e0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .weather-app button:hover {
+    background-color: #0056b3;
+  }
+  
+  #weatherInfo {
+    margin-top: 20px;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  

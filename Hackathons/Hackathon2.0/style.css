@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+    padding: 0;
+    margin: 10px;
+    border-radius: 10px;
+    /* display: block;
+    align-items: center;
+    justify-content: center */
+
+}
+
+
+#tanu{
+    background-color: rgb(100, 98, 98);
+    border-radius: 15px;
+    height: 150px;
+}
+
+h1{
+    margin-top: 5px;
+    margin-left: 37vw;
+}
+button{
+    font-size: large;
+    background-color: rgb(255, 255, 255);
+    border-radius: 11px;
+    margin-left: 160px;
+    margin-top: 10px;
+}
+
+
+
+#p1{
+    border-radius: 20px;
+     margin-top: 10px;
+}

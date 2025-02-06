@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+}
+
+.circle{
+    background-color: red;
+    height: 60vh;
+    width: 60vh;
+    border-radius: 50%;
+    /*margin:auto; horizontaly chejo ko center pe la ke rakh deta hai*/
+    margin: auto;
+    margin-top: 20vh;
+}
+
+/*How to center a div*/
+
+/* agar mai har chij ko vw ke terms me likhu to kya maijapan ka flage bna skta hu??*/
+
+/*  homework ,finland flag ,ireland flag*/

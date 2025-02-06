@@ -1,0 +1,28 @@
+
+/* universal selector(*) */
+
+*{
+    background-color: aqua;
+}
+
+/* Group selector*/
+h1,h2,p,#third{
+    background-color: tan;
+}
+
+
+/*select by attribute*/
+h2[draggable="true"]{
+    background-color: blueviolet;
+}
+
+
+/*select by descendent*/
+section p{
+    background-color: aqua;
+}
+
+/*select by child*/
+section>p{
+    background-color: brown;
+}

@@ -1,0 +1,39 @@
+.container{
+    height: 800px;
+    width: 800px;
+    background-color: aqua;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    height: 300px;
+    width: 300px;
+    border-radius: 150px;
+    background-color: orange;
+    margin: 10px;
+    transition-property: background-color;
+    transition-duration: 3s;
+    transition-timing-function: linear;
+    transition-delay: 1s;
+
+}
+
+/* shorthand notation kya hai? */
+.box:hover{
+    background-color: black;
+    height: 600px;
+    width: 600px;
+}
+
+   /*box-shadow: -10px -20px; horizontal and vertical*/
+   /* box-shadow: -10px -20px black; color is added*/
+   /* box-shadow: -20px -20px 5px black; blur is added*/
+   /* box-shadow: -10px -20px 5px 50px black*/
+   /*box-shadow: inset 0px 0px  5px 10px black;*/
+   /*inset se box shadow andar ki taraf jayega*/
+
+
+   /* text-shadow is homework*/
